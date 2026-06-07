@@ -1,5 +1,6 @@
 #random forest -pest abundance
 #update : 2024-12-03
+#edit : 丹宏
 
 #needed library
 library(readxl)
@@ -19,44 +20,7 @@ summary (insect_microclimate_1214$total_abundance_log)
 summary (insect_microclimate_clean)
 boxplot(insect_microclimate_clean$total_abundance_log)
 
-"daily_mean_soil_temp"                            
-"daily_solar_radiation"                           
-"daily_sun_hours"                                 
-[83] "daily_mean_temp"                                 
-[84] "daily_mean_humidity"                             
-[85] "daily_precipitation"                             
-[86] "daily_mean_soil_conductivity"                    
-[87] "daily_mean_soil_moisture"                        
-[88] "daily_high_soil_temp"                            
-[89] "daily_low_soil_temp"                             
-[90] "daily_start_soil_conductivity"                   
-[91] "daily_end_soil_conductivity"                     
-[92] "daily_high_soil_conductivity"                    
-[93] "daily_low_soil_conductivity"                     
-[94] "daily_start_soil_moisture"                       
-[95] "daily_end_soil_moisture"                         
-[96] "daily_high_soil_moisture"                        
-[97] "daily_low_soil_moisture"                         
-[98] "daily_low_temp"                                  
-[99] "daily_high_humidity"                             
-[100] "daily_low_humidity"                              
-[101] "three_day_cumulative_precip"                     
-[102] "precip_centered_three_day_rolling_average"       
-[103] "three_day_mean_humidity"                         
-[104] "humidity_centered_three_day_rolling_average"     
-[105] "three_day_mean_soil_moisture"                    
-[106] "soil_moisture_centered_three_day_rolling_average"
-[107] "five_day_cumulative_precip"                      
-[108] "seven_day_cumulative_precip"                     
-[109] "ten_day_cumulative_precip"                       
-[110] "five_day_mean_soil_moisture"                     
-[111] "seven_day_mean_soil_moisture"                    
-[112] "three_day_mean_temp"                             
-[113] "five_day_mean_temp"                              
-[114] "seven_day_mean_temp"                             
-[115] "three_day_mean_soil_temp"                        
-[116] "five_day_mean_soil_temp"                         
-[117] "seven_day_mean_soil_temp"
+
 
 total_insect_cat_abundance_microclimate <-insect_microclimate_1214 %>%
   select(cat_total_abundance_log, daily_mean_soil_temp,
