@@ -17,10 +17,10 @@ This project is the core data science deliverable of the Ministry of Agriculture
 ---
 
 ## 📈 資料 Pipeline 與模型架構 (Data Pipeline & Model Architecture)
-1. **數據預處理 (Data Preprocessing):** - 整合多個大豆種植球季（Spring & Fall Seasons）之連續型田間觀測數據。
+1. **數據預處理 (Data Preprocessing):** - 大豆春作（Spring）之連續型田間觀測數據。
   
 2. **模型訓練 (Model Training):**
-   - 以隨機森林演算法針對蚜蟲豐度（Aphid Abundance）進行迴歸預測（Regression Modeling）。
+   - 以隨機森林演算法針對昆蟲豐度（Aphid Abundance）進行迴歸預測（Regression Modeling）。
    - 透過特徵重要性分析（Variable Importance Analysis, IncNodePurity / %IncMSE），拆解土壤因子與微氣候對害蟲爆發的驅動權重。
 3. **驗證機制 (Validation):**
    - 導入 K-fold 交叉驗證 (Cross-Validation)，確保模型在不同田區與季節間的泛化能力（Generalization Ability），防止過度擬合 (Overfitting)。
