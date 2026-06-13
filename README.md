@@ -1,8 +1,8 @@
 # 運用隨機森林演算法預測大豆田總昆蟲、害蟲之田間豐度動態
-# Predicting Aphid Abundance Dynamics in Soybean Agroecosystems Using Random Forest
+# Predicting Pest Insect Abundance Dynamics in Soybean Agroecosystems Using Random Forest
 
 ## 📌 專案概述 (Project Overview)
-本專案為農業部 113 年度科技計畫《生物與非生物因子對大豆田害蟲與益蟲相之影響》之核心資料科學產出。本研究透過實地部署之 Internet of Things (IoT) 環境感測器與微氣候氣象站，收集高頻率之土壤理化性質（土壤水分 Moisture、土壤電導度 EC）及微氣候大數據。並運用 **R 語言隨機森林 (Random Forest) 機器學習演算法**，克服傳統線性模型之侷限，成功量化非生物因子對大豆蚜蟲（Aphid）群落豐度波動之關鍵驅動變數，建立高準確度之害蟲預測模型。
+本專案為農業部 113 年度科技計畫《生物與非生物因子對大豆田害蟲與益蟲相之影響》之核心資料科學產出。本研究透過實地部署之 Internet of Things (IoT) 環境感測器與微氣候氣象站，收集高頻率之土壤理化性質（土壤水分 Moisture、土壤電導度 EC）及微氣候大數據。並運用 **R 語言隨機森林 (Random Forest) 機器學習演算法**，克服傳統線性模型之侷限，成功量化非生物因子對大豆害蟲群落豐度波動之關鍵驅動變數，建立高準確度之害蟲預測模型。
 
 This project is the core data science deliverable of the Ministry of Agriculture's 113-year technology project. By deploying field-based IoT environmental sensors and microclimate stations, we collected high-frequency environmental big data (Soil Moisture, Electrical Conductivity, and microclimate variables). A **Random Forest machine learning algorithm** was implemented in R to overcome the limitations of traditional linear models, successfully quantifying critical abiotic drivers and constructing a high-accuracy predictive model for aphid population abundance.
 
