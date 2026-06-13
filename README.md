@@ -21,11 +21,15 @@ This project is the core data science deliverable of the Ministry of Agriculture
   
 2. **模型訓練 (Model Training):**
    - 以隨機森林演算法針對昆蟲豐度（Aphid Abundance）進行迴歸預測（Regression Modeling）。
-   - 透過特徵重要性分析（Variable Importance Analysis, IncNodePurity / %IncMSE），拆解土壤因子與微氣候對害蟲爆發的驅動權重。
-3. **驗證機制 (Validation):**
-   - 導入 K-fold 交叉驗證 (Cross-Validation)，確保模型在不同田區與季節間的泛化能力（Generalization Ability），防止過度擬合 (Overfitting)。
+   - 透過特徵重要性分析（Variable Importance Analysis, IncNodePurity / %IncMSE），拆解微氣候對害蟲爆發的驅動權重。
+   - 將連續型的昆蟲豐度資料進行對數轉型（Log Transformation）與類別化處理，定義為模型之應變數（`cat_total_abundance_log`）。
+2. **模型訓練與特徵分析 (Model Training & Variable Importance):**
+   - 以隨機森林演算法針對目標類別進行分類預測，樹木數量設定為 `ntree = 500`。
+   - 啟用變數重要性計算（`importance = TRUE`），透過 `varImpPlot()` 輸出特徵重要性排行，釐清土壤環境因子對群落豐度的驅動權重。
+3. **驗證機制與成效評估 (Validation & Evaluation):**
+   - 導入隨機森林內建之 **Out-of-Bag (OOB)** 進行無偏的泛化誤差（Generalization Error）估計，防範模型過度擬合。
+   - 提取模型之混淆矩陣（Confusion Matrix），並透過 `ggplot2` 與 `viridis` 繪製**混淆矩陣熱圖（Confusion Matrix Heatmap)**，直觀評估預測值（Predicted Categories）與真實觀測值（Observed Categories）之間的分類精準度與錯誤率分佈。
 
----
 
 
 ## 📂 檔案結構 (File Structure)
@@ -38,4 +42,4 @@ This project is the core data science deliverable of the Ministry of Agriculture
 
 ## 👥 作者與專案背景 (Author & Context)
 - **開發者 (Developer):** 楊丹宏 (Dan-Hong Yang) | 國立臺灣大學昆蟲學系碩士
-- **研究室 (Laboratory):** NTU Insect-Plant Interactions Lab (指導教授：林柏安 助理教授)
+- **研究室 (Laboratory):** NTU Insect-Plant Interactions Lab (指導教授：林柏安 助理教授、Dr. Steven Wu)
